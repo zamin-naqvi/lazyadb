@@ -1,0 +1,26 @@
+[package]
+name = "lazyadb"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "A terminal UI for adb: logcat, apps, files and devices in one screen"
+license = "MIT"
+repository = "https://github.com/zamin-naqvi/lazyadb"
+authors = ["Zamin.dev"]
+keywords = ["adb", "android", "tui", "logcat", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+readme = "README.md"
+exclude = ["assets/"]
+
+[dependencies]
+anyhow = "1.0.105"
+ratatui = "0.30.2"
+
+[dev-dependencies]
+fontdue = "0.9.5"
+gif = "0.14.2"
+png = "0.18.1"
+
+[profile.release]
+strip = true
+lto = true
