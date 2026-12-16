@@ -6,7 +6,6 @@
 
 Like [lazygit](https://github.com/jesseduffield/lazygit), but for Android devices.
 
-[![CI](https://github.com/zamin-naqvi/lazyadb/actions/workflows/ci.yml/badge.svg)](https://github.com/zamin-naqvi/lazyadb/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/zamin-naqvi/lazyadb?color=3fb950)](https://github.com/zamin-naqvi/lazyadb/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/zamin-naqvi/lazyadb/total?color=58a6ff)](https://github.com/zamin-naqvi/lazyadb/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -48,15 +47,9 @@ Android work means juggling `adb logcat | grep`, `adb shell pm list packages`, `
 
 ### Download a binary
 
-Grab the archive for your system from the [latest release](https://github.com/zamin-naqvi/lazyadb/releases/latest), unzip it and put `lazyadb` (or `lazyadb.exe`) somewhere on your `PATH`.
+**Windows x64:** download [`lazyadb-v0.1.0-x86_64-pc-windows.zip`](https://github.com/zamin-naqvi/lazyadb/releases/download/v0.1.0/lazyadb-v0.1.0-x86_64-pc-windows.zip) from the [latest release](https://github.com/zamin-naqvi/lazyadb/releases/latest), unzip it and run `lazyadb.exe`. Put it in a folder on your `PATH` to run it from anywhere.
 
-| System | File |
-|---|---|
-| Windows x64 | `lazyadb-…-x86_64-pc-windows-msvc.zip` |
-| macOS Apple Silicon | `lazyadb-…-aarch64-apple-darwin.tar.gz` |
-| macOS Intel | `lazyadb-…-x86_64-apple-darwin.tar.gz` |
-| Linux x64 | `lazyadb-…-x86_64-unknown-linux-gnu.tar.gz` |
-| Linux ARM64 | `lazyadb-…-aarch64-unknown-linux-gnu.tar.gz` |
+**macOS and Linux:** prebuilt binaries are coming. Until then, install with Cargo (below).
 
 ### With Cargo
 
